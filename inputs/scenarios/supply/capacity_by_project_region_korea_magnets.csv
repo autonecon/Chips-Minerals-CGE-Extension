@@ -1,0 +1,94 @@
+# ga, ge, mag and ree build-out by project region (as ceilings, or as real
+# capacity with REE_CAP_PATH_REAL=1). Total addition as the good-wide path ((index - 1) x non-China
+# output in the split); shares by each project's tonnes that year. ga: asia_cn ERG Pavlodar (6 t 2026, 15 t from 2027), eu Metlen
+# (25 t 2027, 50 t from 2028), kor Korea Zinc Onsan (15.5 t from 2028), usa Korea Zinc Clarksville (54 t from 2030), oth_allies
+# Alcoa Wagerup + Rio Tinto (32 t 2027, 64 t from 2028). ge: usa Korea Zinc Clarksville (44 t from 2030). Other regions: index 1.
+# ga: non-China output 13.3667 $m; region base asia_cn 0.0225, eu 2.3675, kor 0.0714, usa 2.5413, oth_allies 3.7612
+# ge: non-China output 116.2740 $m; region base kor 1.7000, usa 18.7345
+# mag and ree: the same rule, with additions placed by project region and summing to the IEA totals.
+# Korea magnet placement (sensitivity): magnet additions outside China include 10 of the 56.35 kt in Korea (the planned Pohang plant, 10 kt); the other regions' additions are scaled by 46.35/56.35, so the total path is unchanged.
+good,region,year,index
+ga,*,2025,1
+ga,*,2026,1
+ga,*,2027,1
+ga,*,2028,1
+ga,*,2029,1
+ga,*,2030,1
+ga,asia_cn,2025,1
+ga,asia_cn,2026,396.217
+ga,asia_cn,2027,988.993
+ga,asia_cn,2028,988.995
+ga,asia_cn,2029,988.995
+ga,asia_cn,2030,988.995
+ga,eu,2025,1
+ga,eu,2026,1
+ga,eu,2027,16.6834
+ga,eu,2028,32.3668
+ga,eu,2029,32.3668
+ga,eu,2030,32.3668
+ga,kor,2025,1
+ga,kor,2026,1
+ga,kor,2027,1
+ga,kor,2028,323.257
+ga,kor,2029,323.257
+ga,kor,2030,323.256
+ga,oth_allies,2025,1
+ga,oth_allies,2026,1
+ga,oth_allies,2027,13.6359
+ga,oth_allies,2028,26.2718
+ga,oth_allies,2029,26.2718
+ga,oth_allies,2030,26.2718
+ga,usa,2025,1
+ga,usa,2026,1
+ga,usa,2027,1
+ga,usa,2028,1
+ga,usa,2029,1
+ga,usa,2030,32.5589
+ge,*,2025,1
+ge,*,2027,1
+ge,*,2028,1
+ge,*,2029,1
+ge,*,2030,1
+ge,kor,2025,1
+ge,kor,2027,1
+ge,kor,2028,13.6671
+ge,kor,2029,13.6671
+ge,kor,2030,13.666
+ge,usa,2025,1
+ge,usa,2027,1
+ge,usa,2028,1
+ge,usa,2029,1
+ge,usa,2030,6.05707
+ree,oth_allies,2025,1
+ree,usa,2025,1
+ree,asia_cn,2025,1
+ree,eu,2025,1
+ree,*,2025,1
+ree,oth_allies,2030,5.53431
+ree,usa,2030,10.8956
+ree,asia_cn,2030,1.70907
+ree,eu,2030,1.90624
+ree,*,2030,1
+ree,oth_allies,2035,6.03138
+ree,usa,2035,11.9804
+ree,asia_cn,2035,1.78681
+ree,eu,2035,2.00559
+ree,*,2035,1
+mag,usa,2025,1
+mag,ind,2025,1
+mag,eu,2025,1
+mag,asia_cn,2025,1
+mag,kor,2025,1
+mag,*,2025,1
+mag,usa,2030,78.9051
+mag,ind,2030,53.4879
+mag,eu,2030,3.89612
+mag,asia_cn,2030,8.20828
+mag,kor,2030,61.9455
+mag,*,2030,1
+mag,usa,2035,156.81
+mag,ind,2035,105.976
+mag,eu,2035,6.79224
+mag,asia_cn,2035,15.4166
+mag,kor,2035,122.891
+mag,*,2035,1

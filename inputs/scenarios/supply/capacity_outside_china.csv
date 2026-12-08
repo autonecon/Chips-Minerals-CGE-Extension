@@ -1,0 +1,44 @@
+# Output path outside China, index on the baseline's 2025 output (REE_CAP_PATH_BASE), linear between points, flat after:
+# ree: refining outside China, IEA critical minerals dataset base case 14.4 kt (2025), 29.9 (2030), 31.6 (2035): 1, 2.076, 2.194
+# mag: see the mag note below (an index of its own on a magnet base)
+# sb: flat (index 1)
+# yt: S&P Global (2026) yttrium market report, October, p. 6 (a subscription report, not public): resilient Y2O3 output 150 (2025), 236, 377, 754, 1,611, 2,917 t (2030), index on 2025, shifted 3 years for chip-grade qualification (3 years, range 2-4; a simplification: the lag applies to every buyer of yt): 1 to 2028, 1.573 (2029), 2.513 (2030), 5.027 (2031), 10.74 (2032), 19.45 from 2033, flat after (S&P stops at 2030; high case = announced capacity 4,963 t, not in this file)
+# w (the limit outside China is APT smelting, not ore): "there is currently no news of new independent APT smelter construction" and a new one needs "a construction period of 2-3 years" (SMM, 4 Sep 2026); new mines (Sangdong, Hemerdon) feed existing smelters under long contracts, so they add no smelted supply here. Added: Mitsubishi Materials recycled APT, Akita, doubling to 2,400 t WO3 from April 2029 (+1,200 t WO3 = ~950 t W, converted here; SMM 10 Sep 2026) on 13,800 t W outside China (2022, USGS MCS 2024): 1.069 from 2029; Masan's oxide expansion to over 8,000 t is undated and left out. Shifted 3 years for qualification as the other goods: 1 to 2031, 1.069 from 2032
+# mag (used in the runs): same measure in
+# numerator and denominator: non-China NdFeB 57 kt in 2035 (IEA GCMO 2026 p.183, existing and announced, base case) over ~19 kt
+# in 2025 (15% of magnet demand, p.262; 93 kt REE demand, p.362): 3.0 in 2035, straight line from 1 in 2025 (2.0 in 2030), flat
+# after; low 1.45/1.9, high 2.8/4.0.
+# ga, ge (used in the runs): ga: base = USGS MCS 2026 gallium, 2025 primary output outside China ~9 t (Japan 3, Russia 6). Additions: Korea Zinc
+# Clarksville 54 t from 2030 (the IEA table, GCMO 2026 p.200, lists Clarksville's 54 t under germanium and 44 t under gallium; the company's presentation gives the 54 t as gallium), Alcoa Wagerup +30 t 2027 / +60 t from 2028 (first phase; second undated,
+# out), Rio Tinto Jonquiere +2 t 2027 / +4 t from 2028, ERG Pavlodar +6 t 2026 / +15 t from 2027 (ERG release; Metalnomist 2 Mar 2026), Metlen Agios Nikolaos +25 t 2027 / +50 t from 2028 (Mining Weekly 29 Jul 2026), Korea Zinc Onsan +15.5 t from 2028 (Korea Herald Business 11 Sep 2026); index (9 + additions) / 9: 2025 1.0, 2026 1.6667, 2027 9.0, 2028 17.0556, 2029 17.0556, 2030 23.0556, flat after.
+# ge: Korea Zinc Onsan +10 t from 2028 and Clarksville +44 t from 2030 on IEA's implied ~54 t diversified base: 1 to 2027,
+# 1.1852 in 2028-29, 2.0 from 2030.
+good,year,index
+ree,2025,1
+ree,2030,2.0764
+ree,2035,2.1944
+sb,2025,1
+yt,2025,1
+yt,2028,1
+yt,2029,1.573
+yt,2030,2.513
+yt,2031,5.027
+yt,2032,10.74
+yt,2033,19.45
+w,2025,1
+w,2031,1
+w,2032,1.069
+mag,2025,1.0
+mag,2030,2.0
+mag,2035,3.0
+ga,2025,1.0
+ga,2026,1.6667
+ga,2027,9.0
+ga,2028,17.0556
+ga,2029,17.0556
+ga,2030,23.0556
+ge,2025,1.0
+ge,2027,1.0
+ge,2028,1.1852
+ge,2029,1.1852
+ge,2030,2.0

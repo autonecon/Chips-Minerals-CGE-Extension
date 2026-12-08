@@ -1,0 +1,48 @@
+kind,group,v55_codes,gtap10_extra_codes
+region,usa,USA,
+region,eu,AUT BEL BGR HRV CYP CZE DNK EST FIN FRA DEU GRC HUN IRL ITA LVA LTU LUX MLT NLD POL PRT ROU SVK SVN ESP SWE,
+region,gbr,GBR,
+region,jpn,JPN,
+region,kor,KOR,
+region,twn,TWN,
+region,oth_allies,AUS CAN CHE ISR NOR NZL XNA XWE,
+region,chn,CHN HKG MAC,
+region,rus,RUS,
+region,oth_cnbloc,BLR IRN PRK,
+region,ind,IND,
+region,vnm,VNM,
+region,idn,IDN,
+region,tur,TUR,
+region,sau,SAU,
+region,bra,BRA,
+region,mex,MEX,
+region,asia_us,ARE ARM BHR BTN GEO JOR KWT LBN MDV PHL QAT SGP SYR THA TLS,
+region,asia_cn,AFG AZE BGD BRN IRQ KAZ KGZ KHM LAO LKA MMR MNG MYS NPL OMN PAK PAL TJK TKM UZB YEM,
+region,afr_us,BEN BWA CIV COD CPV GHA GMB KEN LBR LBY LSO MAR MUS MWI STP SWZ TUN,
+region,afr_cn,AGO BFA CAF CMR COG DZA EGY ETH GAB GIN GNB GNQ MDG MLI MOZ MRT NAM NER NGA SEN SLE TCD TGO TZA UGA XEF XNF ZAF ZMB ZWE,
+region,oth_us,ALB ARG BIH CHL COL CRI DOM FJI GTM GUY HND MDA MKD PAN PER PNG SLV SRB SUR TTO UKR URY VEN VUT XCB XOC XSM XWB,
+region,oth_cn,NIC SLB,
+sector,coal,coa,coa
+sector,oil,oil,oil
+sector,gas,gas,gas gdt
+sector,petro,pet,p_c
+sector,ely,ely,ely
+sector,agri,crp for fsh,pdr wht gro v_f osd c_b pfb ocr ctl oap rmk wol frs fsh
+sector,chm,chm,chm
+sector,eint,pha rpl nmm stl pap ore min msp,bph rpp nmm i_s ppp oxt
+sector,nfm,nfm,nfm
+sector,fmp,fmp,fmp
+sector,elc,elc,ele
+sector,eeq,eeq,eeq
+sector,mach,mac,ome
+sector,mvh,mvh,mvh
+sector,manuf,fbt tal wod omf shp tre,cmt omt vol mil pcr sgr ofd b_t tex wap lea lum omf otn
+sector,con,con,cns
+sector,trd,trd,trd
+sector,transport,rdt sea air whs pst,otp wtp atp whs
+sector,ict,pub tel its,cmn
+sector,fin,fin,ofi ins
+sector,realestate,rle,rsa dwe
+sector,prof_bus,pro adm,obs
+sector,public,gov edu hea,osg edu hht
+sector,oth_svc,wat hos art ots hhe,wtr afs ros

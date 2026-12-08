@@ -1,0 +1,116 @@
+region,occupation,persons_thousands,share,countries_with_data,source
+usa,off_mgr_pros,56730.193,0.346989,1,ilostat
+usa,tech_aspros,29057.892,0.177732,1,ilostat
+usa,clerks,13525.102,0.082726,1,ilostat
+usa,service_shop,24057.852,0.147149,1,ilostat
+usa,ag_othlowsk,40121.824,0.245404,1,ilostat
+can,off_mgr_pros,,0.376079,0,peer average (assumed): usa gbr aus_nzl
+can,tech_aspros,,0.151105,0,peer average (assumed): usa gbr aus_nzl
+can,clerks,,0.085422,0,peer average (assumed): usa gbr aus_nzl
+can,service_shop,,0.155782,0,peer average (assumed): usa gbr aus_nzl
+can,ag_othlowsk,,0.231613,0,peer average (assumed): usa gbr aus_nzl
+gbr,off_mgr_pros,14112.639,0.414402,1,ilostat
+gbr,tech_aspros,4816.505,0.141431,1,ilostat
+gbr,clerks,3018.433,0.088633,1,ilostat
+gbr,service_shop,5085.03,0.149316,1,ilostat
+gbr,ag_othlowsk,7022.865,0.206218,1,ilostat
+eu,off_mgr_pros,58239.879,0.283991,26,ilostat
+eu,tech_aspros,33118.261,0.161492,26,ilostat
+eu,clerks,19725.937,0.096188,26,ilostat
+eu,service_shop,33104.42,0.161425,26,ilostat
+eu,ag_othlowsk,60888.016,0.296904,26,ilostat
+oth_europe,off_mgr_pros,10160.54,0.21885,7,ilostat
+oth_europe,tech_aspros,4226.739,0.091041,7,ilostat
+oth_europe,clerks,3446.539,0.074236,7,ilostat
+oth_europe,service_shop,8576.537,0.184732,7,ilostat
+oth_europe,ag_othlowsk,20016.58,0.431142,7,ilostat
+rus,off_mgr_pros,24203.586,0.329492,1,ilostat
+rus,tech_aspros,10919.664,0.148653,1,ilostat
+rus,clerks,2655.055,0.036144,1,ilostat
+rus,service_shop,11220.276,0.152745,1,ilostat
+rus,ag_othlowsk,24458.789,0.332966,1,ilostat
+eurasia,off_mgr_pros,2674.711,0.235412,4,ilostat
+eurasia,tech_aspros,919.914,0.080965,4,ilostat
+eurasia,clerks,300.541,0.026452,4,ilostat
+eurasia,service_shop,1749.678,0.153996,4,ilostat
+eurasia,ag_othlowsk,5716.977,0.503174,4,ilostat
+chn,off_mgr_pros,,0.130953,0,peer average (assumed): asean bra mex
+chn,tech_aspros,,0.067919,0,peer average (assumed): asean bra mex
+chn,clerks,,0.064165,0,peer average (assumed): asean bra mex
+chn,service_shop,,0.220848,0,peer average (assumed): asean bra mex
+chn,ag_othlowsk,,0.516114,0,peer average (assumed): asean bra mex
+jpn,off_mgr_pros,14060.365,0.19883,1,ilostat (filled JPN:tech_aspros at world ratio)
+jpn,tech_aspros,4621.094,0.065348,1,ilostat (filled JPN:tech_aspros at world ratio)
+jpn,clerks,14004.9,0.198045,1,ilostat (filled JPN:tech_aspros at world ratio)
+jpn,service_shop,17584.131,0.24866,1,ilostat (filled JPN:tech_aspros at world ratio)
+jpn,ag_othlowsk,20445.17,0.289118,1,ilostat (filled JPN:tech_aspros at world ratio)
+kor,off_mgr_pros,,0.283222,0,peer average (assumed): jpn eu aus_nzl
+kor,tech_aspros,,0.12033,0,peer average (assumed): jpn eu aus_nzl
+kor,clerks,,0.12638,0,peer average (assumed): jpn eu aus_nzl
+kor,service_shop,,0.193655,0,peer average (assumed): jpn eu aus_nzl
+kor,ag_othlowsk,,0.276412,0,peer average (assumed): jpn eu aus_nzl
+twn,off_mgr_pros,,0.283222,0,peer average (assumed): jpn eu aus_nzl
+twn,tech_aspros,,0.12033,0,peer average (assumed): jpn eu aus_nzl
+twn,clerks,,0.12638,0,peer average (assumed): jpn eu aus_nzl
+twn,service_shop,,0.193655,0,peer average (assumed): jpn eu aus_nzl
+twn,ag_othlowsk,,0.276412,0,peer average (assumed): jpn eu aus_nzl
+ind,off_mgr_pros,41248.335,0.086555,1,ilostat
+ind,tech_aspros,12647.811,0.02654,1,ilostat
+ind,clerks,11050.176,0.023188,1,ilostat
+ind,service_shop,63131.847,0.132475,1,ilostat
+ind,ag_othlowsk,348478.916,0.731243,1,ilostat
+oth_sasia,off_mgr_pros,13082.074,0.078036,7,ilostat
+oth_sasia,tech_aspros,6358.444,0.037929,7,ilostat
+oth_sasia,clerks,2583.154,0.015409,7,ilostat
+oth_sasia,service_shop,26477.063,0.157938,7,ilostat
+oth_sasia,ag_othlowsk,119141.676,0.710689,7,ilostat
+asean,off_mgr_pros,26597.392,0.082706,10,ilostat
+asean,tech_aspros,11081.207,0.034458,10,ilostat
+asean,clerks,14452.589,0.044941,10,ilostat
+asean,service_shop,73820.548,0.229549,10,ilostat
+asean,ag_othlowsk,195637.845,0.608346,10,ilostat
+aus_nzl,off_mgr_pros,5346.01,0.366846,1,ilostat
+aus_nzl,tech_aspros,1954.973,0.134151,1,ilostat
+aus_nzl,clerks,1237.336,0.084907,1,ilostat
+aus_nzl,service_shop,2490.236,0.170881,1,ilostat
+aus_nzl,ag_othlowsk,3544.35,0.243215,1,ilostat
+bra,off_mgr_pros,17379.714,0.171538,1,ilostat
+bra,tech_aspros,9159.065,0.0904,1,ilostat
+bra,clerks,8621.147,0.085091,1,ilostat
+bra,service_shop,22652.871,0.223584,1,ilostat
+bra,ag_othlowsk,43504.303,0.429388,1,ilostat
+mex,off_mgr_pros,8171.992,0.138616,1,ilostat
+mex,tech_aspros,4651.511,0.078901,1,ilostat
+mex,clerks,3682.438,0.062463,1,ilostat
+mex,service_shop,12345.626,0.209411,1,ilostat
+mex,ag_othlowsk,30102.415,0.510609,1,ilostat
+oth_latam,off_mgr_pros,12806.445,0.142878,13,ilostat
+oth_latam,tech_aspros,6712.702,0.074892,13,ilostat
+oth_latam,clerks,6042.499,0.067414,13,ilostat
+oth_latam,service_shop,19862.636,0.221601,13,ilostat
+oth_latam,ag_othlowsk,44208.007,0.493215,13,ilostat
+irn,off_mgr_pros,3780.241,0.157016,1,ilostat
+irn,tech_aspros,1430.601,0.059421,1,ilostat
+irn,clerks,843.843,0.03505,1,ilostat
+irn,service_shop,4047.904,0.168133,1,ilostat
+irn,ag_othlowsk,13972.963,0.58038,1,ilostat
+gulf,off_mgr_pros,2488.329,0.240442,1,ilostat
+gulf,tech_aspros,1251.913,0.12097,1,ilostat
+gulf,clerks,605.789,0.058536,1,ilostat
+gulf,service_shop,1322.507,0.127791,1,ilostat
+gulf,ag_othlowsk,4680.451,0.452262,1,ilostat
+mena,off_mgr_pros,9365.175,0.181217,6,ilostat
+mena,tech_aspros,3582.547,0.069322,6,ilostat
+mena,clerks,2222.328,0.043002,6,ilostat
+mena,service_shop,10639.684,0.205879,6,ilostat
+mena,ag_othlowsk,25869.697,0.50058,6,ilostat
+ssa,off_mgr_pros,18832.686,0.054709,33,ilostat
+ssa,tech_aspros,7189.152,0.020885,33,ilostat
+ssa,clerks,2826.903,0.008212,33,ilostat
+ssa,service_shop,69799.306,0.202767,33,ilostat
+ssa,ag_othlowsk,245585.707,0.713427,33,ilostat
+rest,off_mgr_pros,931.392,0.150824,5,ilostat
+rest,tech_aspros,198.003,0.032063,5,ilostat
+rest,clerks,135.236,0.021899,5,ilostat
+rest,service_shop,1276.388,0.20669,5,ilostat
+rest,ag_othlowsk,3634.342,0.588523,5,ilostat

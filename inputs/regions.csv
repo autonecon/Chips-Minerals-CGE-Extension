@@ -1,0 +1,24 @@
+region,kind,score,net_pull_us,v55_regions
+usa,us_bloc,,,usa
+eu,us_bloc,,,aut bel bgr hrv cyp cze dnk est fin fra deu grc hun irl ita lva ltu lux mlt nld pol prt rou svk svn esp swe
+gbr,us_bloc,,,gbr
+jpn,us_bloc,,,jpn
+kor,us_bloc,,,kor
+twn,us_bloc,,,twn
+oth_allies,us_bloc,,,aus can che isr nor nzl xna xwe
+chn,cn_bloc,,,chn hkg mac
+rus,cn_bloc,,,rus
+oth_cnbloc,cn_bloc,,,blr irn prk
+ind,cn_sphere,-0.087,-0.043,ind
+vnm,cn_sphere,-0.635,-0.307,vnm
+idn,cn_sphere,-0.766,-0.365,idn
+tur,us_sphere,3.429,0.937,tur
+sau,cn_sphere,-0.238,-0.118,sau
+bra,us_sphere,0.323,0.16,bra
+mex,us_sphere,1.367,0.594,mex
+asia_us,us_sphere,0.626,0.303,are arm bhr btn geo jor kwt lbn mdv phl qat sgp syr tha tls
+asia_cn,cn_sphere,-0.554,-0.27,afg aze bgd brn irq kaz kgz khm lao lka mmr mng mys npl omn pak pal tjk tkm uzb yem
+afr_us,us_sphere,0.778,0.37,ben bwa civ cod cpv gha gmb ken lbr lby lso mar mus mwi stp swz tun
+afr_cn,cn_sphere,-0.656,-0.317,ago bfa caf cmr cog dza egy eth gab gin gnb gnq mdg mli moz mrt nam ner nga sen sle tcd tgo tza uga xef xnf zaf zmb zwe
+oth_us,us_sphere,1.391,0.601,alb arg bih chl col cri dom fji gtm guy hnd mda mkd pan per png slv srb sur tto ukr ury ven vut xcb xoc xsm xwb
+oth_cn,cn_sphere,-1.0,-0.462,nic slb

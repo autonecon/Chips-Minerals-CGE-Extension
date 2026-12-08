@@ -1,0 +1,182 @@
+# 5 China blocks with no flow are left out (agafr_us agoth_cn aeafr_us aeoth_cn aeoth_cnbloc; no 2022 chn flows in the cap reference); otherwise as described below
+# the 50% minerals path plus China caps to every non-bloc region (afr_cn afr_us asia_cn asia_us bra idn ind mex oth_cn oth_cnbloc oth_us rus sau tur vnm) for ree mag ga ge sb yt w at the scenario cut from 2027 (no 2025-26 rows: not cut then; yt cut 0.50)
+# today's cuts plus the scenario cut: yt/w follow today's cuts to 2026; from 2027 each yx/wx block is max(its 2026 cut, 0.50); the five other minerals (ree, mag, ga, ge, sb) cut 0.50 from 2027 to every US-bloc destination (sudden, held); yttrium's scenario cut is capped at 0.70, which binds only in the 80% file
+# yt on importer records 2025-26; 2027+ usa/jpn importer 2026 held, others max(importer 2026, 0.50); w and the other minerals as in the line above
+year,block,cut,basis
+2025,yxjpn,0.1047,yt importer record: imports; all origins; 2025 calendar year and 2026 Jan-Sep against the same months of 2024; before leak; raw cut 0.105; from national customs records
+2026,yxjpn,0.7420,yt importer record: imports; all origins; 2025 calendar year and 2026 Jan-Sep against the same months of 2024; before leak; raw cut 0.742; from national customs records
+2025,yxkor,0.3555,yt importer record: imports less exports; all partners; 2025 calendar year and 2026 Jan-Sep against the same months of 2024; before leak; raw cut 0.356; from national customs records
+2026,yxkor,0.0000,yt importer record: imports less exports; all partners; 2025 calendar year and 2026 Jan-Sep against the same months of 2024; before leak; raw cut -0.260; from national customs records
+2025,yxtwn,0.4675,yt importer record: partner records: China direct + Japan's exports (2846.90.000) + Korea's exports (yttrium oxide); 2025 calendar year and 2026 Jan-Sep against the same months of 2024; before leak; raw cut 0.468; from national customs records
+2026,yxtwn,0.2913,yt importer record: partner records: China direct + Japan's exports (2846.90.000) + Korea's exports (yttrium oxide); 2025 calendar year and 2026 Jan-Sep against the same months of 2024; before leak; raw cut 0.291; from national customs records
+2025,yxusa,0.7207,yt importer record: partner records: China direct + Japan's exports (2846.90.000) + Korea's exports (yttrium oxide); 2025 calendar year and 2026 Jan-Sep against the same months of 2024; before leak; raw cut 0.721; from national customs records
+2026,yxusa,0.5245,yt importer record: partner records: China direct + Japan's exports (2846.90.000) + Korea's exports (yttrium oxide); 2025 calendar year and 2026 Jan-Sep against the same months of 2024; before leak; raw cut 0.524; from national customs records
+2025,yxeu,0.4157,yt importer record: partner records: China direct + Japan's exports (2846.90.000) + Korea's exports (yttrium oxide); 2025 calendar year and 2026 Jan-Sep against the same months of 2024; before leak; raw cut 0.416; from national customs records
+2026,yxeu,0.6005,yt importer record: partner records: China direct + Japan's exports (2846.90.000) + Korea's exports (yttrium oxide); 2025 calendar year and 2026 Jan-Sep against the same months of 2024; before leak; raw cut 0.601; from national customs records
+2025,yxgbr,0.0000,yt importer record: fallback: China -> partners outside the 13 in the file; 2025 calendar year and 2026 Jan-Sep against the same months of 2024; before leak; raw cut -0.535; from national customs records
+2026,yxgbr,0.0000,yt importer record: fallback: China -> partners outside the 13 in the file; 2025 calendar year and 2026 Jan-Sep against the same months of 2024; before leak; raw cut -7.993; from national customs records
+2025,yxoth_allies,0.0000,yt importer record: fallback: China -> partners outside the 13 in the file; 2025 calendar year and 2026 Jan-Sep against the same months of 2024; before leak; raw cut -0.535; from national customs records
+2026,yxoth_allies,0.0000,yt importer record: fallback: China -> partners outside the 13 in the file; 2025 calendar year and 2026 Jan-Sep against the same months of 2024; before leak; raw cut -7.993; from national customs records
+2025,wxjpn,0.0000,w: China's exports by region (GACC HS8; all of HS 2841.80 and 8101 less scrap); route-weighted by China's exports through third countries (built outside the model); chip plants' WF6 uncut; 2025 calendar year against 2024; direct cut to jpn -0.007; rises netted against cuts across routes then floored at zero for the destination; before leak; from national customs records
+2026,wxjpn,0.4358,w: China's exports by region (GACC HS8; all of HS 2841.80 and 8101 less scrap); route-weighted by China's exports through third countries (built outside the model); chip plants' WF6 uncut; 2026 Jan-Sep against Jan-Sep 2024; direct cut to jpn 0.729; rises netted against cuts across routes then floored at zero for the destination; before leak; from national customs records
+2025,wxkor,0.0000,w: China's exports by region (GACC HS8; all of HS 2841.80 and 8101 less scrap); route-weighted by China's exports through third countries (built outside the model); chip plants' WF6 uncut; 2025 calendar year against 2024; direct cut to kor -0.297; rises netted against cuts across routes then floored at zero for the destination; before leak; from national customs records
+2026,wxkor,0.0000,w: China's exports by region (GACC HS8; all of HS 2841.80 and 8101 less scrap); route-weighted by China's exports through third countries (built outside the model); chip plants' WF6 uncut; 2026 Jan-Sep against Jan-Sep 2024; direct cut to kor -0.380; rises netted against cuts across routes then floored at zero for the destination; before leak; from national customs records
+2025,wxtwn,0.0000,w: China's exports by region (GACC HS8; all of HS 2841.80 and 8101 less scrap); route-weighted by China's exports through third countries (built outside the model); chip plants' WF6 uncut; 2025 calendar year against 2024; direct cut to twn -0.021; rises netted against cuts across routes then floored at zero for the destination; before leak; from national customs records
+2026,wxtwn,0.0507,w: China's exports by region (GACC HS8; all of HS 2841.80 and 8101 less scrap); route-weighted by China's exports through third countries (built outside the model); chip plants' WF6 uncut; 2026 Jan-Sep against Jan-Sep 2024; direct cut to twn -0.381; rises netted against cuts across routes then floored at zero for the destination; before leak; from national customs records
+2025,wxusa,0.0000,w: China's exports by region (GACC HS8; all of HS 2841.80 and 8101 less scrap); route-weighted by China's exports through third countries (built outside the model); chip plants' WF6 uncut; 2025 calendar year against 2024; direct cut to usa 0.206; rises netted against cuts across routes then floored at zero for the destination; before leak; from national customs records
+2026,wxusa,0.0000,w: China's exports by region (GACC HS8; all of HS 2841.80 and 8101 less scrap); route-weighted by China's exports through third countries (built outside the model); chip plants' WF6 uncut; 2026 Jan-Sep against Jan-Sep 2024; direct cut to usa 0.081; rises netted against cuts across routes then floored at zero for the destination; before leak; from national customs records
+2025,wxeu,0.0000,w: China's exports by region (GACC HS8; all of HS 2841.80 and 8101 less scrap); route-weighted by China's exports through third countries (built outside the model); chip plants' WF6 uncut; 2025 calendar year against 2024; direct cut to eu -0.528; rises netted against cuts across routes then floored at zero for the destination; before leak; from national customs records
+2026,wxeu,0.0000,w: China's exports by region (GACC HS8; all of HS 2841.80 and 8101 less scrap); route-weighted by China's exports through third countries (built outside the model); chip plants' WF6 uncut; 2026 Jan-Sep against Jan-Sep 2024; direct cut to eu -0.916; rises netted against cuts across routes then floored at zero for the destination; before leak; from national customs records
+2025,wxgbr,0.0000,w: China's exports by region (GACC HS8; all of HS 2841.80 and 8101 less scrap); route-weighted by China's exports through third countries (built outside the model); chip plants' WF6 uncut; 2025 calendar year against 2024; direct cut to gbr -4.783; rises netted against cuts across routes then floored at zero for the destination; before leak; from national customs records
+2026,wxgbr,0.0000,w: China's exports by region (GACC HS8; all of HS 2841.80 and 8101 less scrap); route-weighted by China's exports through third countries (built outside the model); chip plants' WF6 uncut; 2026 Jan-Sep against Jan-Sep 2024; direct cut to gbr -3.203; rises netted against cuts across routes then floored at zero for the destination; before leak; from national customs records
+2025,wxoth_allies,0.0000,w: China's exports by region (GACC HS8; all of HS 2841.80 and 8101 less scrap); route-weighted by China's exports through third countries (built outside the model); chip plants' WF6 uncut; 2025 calendar year against 2024; direct cut to oth_allies 0.374; rises netted against cuts across routes then floored at zero for the destination; before leak; from national customs records
+2026,wxoth_allies,0.0014,w: China's exports by region (GACC HS8; all of HS 2841.80 and 8101 less scrap); route-weighted by China's exports through third countries (built outside the model); chip plants' WF6 uncut; 2026 Jan-Sep against Jan-Sep 2024; direct cut to oth_allies 0.726; rises netted against cuts across routes then floored at zero for the destination; before leak; from national customs records
+2027,wxeu,0.5000,"max(2026 cut 0.0000, scenario cut 0.50)"
+2027,wxgbr,0.5000,"max(2026 cut 0.0000, scenario cut 0.50)"
+2027,wxjpn,0.5000,"max(2026 cut 0.4358, scenario cut 0.50)"
+2027,wxkor,0.5000,"max(2026 cut 0.0000, scenario cut 0.50)"
+2027,wxoth_allies,0.5000,"max(2026 cut 0.0014, scenario cut 0.50)"
+2027,wxtwn,0.5000,"max(2026 cut 0.0507, scenario cut 0.50)"
+2027,wxusa,0.5000,"max(2026 cut 0.0000, scenario cut 0.50)"
+2027,yxeu,0.6005,"max(importer record 2026 0.6005, scenario cut 0.50)"
+2027,yxgbr,0.5000,"max(importer record 2026 0.0000, scenario cut 0.50)"
+2027,yxjpn,0.7420,2026 importer record held
+2027,yxkor,0.5000,"max(importer record 2026 0.0000, scenario cut 0.50)"
+2027,yxoth_allies,0.5000,"max(importer record 2026 0.0000, scenario cut 0.50)"
+2027,yxtwn,0.5000,"max(importer record 2026 0.2913, scenario cut 0.50)"
+2027,yxusa,0.5245,2026 importer record held
+2027,arusa,0.5000,scenario cut from 2027, held
+2027,areu,0.5000,scenario cut from 2027, held
+2027,argbr,0.5000,scenario cut from 2027, held
+2027,arjpn,0.5000,scenario cut from 2027, held
+2027,arkor,0.5000,scenario cut from 2027, held
+2027,artwn,0.5000,scenario cut from 2027, held
+2027,aroth_allies,0.5000,scenario cut from 2027, held
+2027,amusa,0.5000,scenario cut from 2027, held
+2027,ameu,0.5000,scenario cut from 2027, held
+2027,amgbr,0.5000,scenario cut from 2027, held
+2027,amjpn,0.5000,scenario cut from 2027, held
+2027,amkor,0.5000,scenario cut from 2027, held
+2027,amtwn,0.5000,scenario cut from 2027, held
+2027,amoth_allies,0.5000,scenario cut from 2027, held
+2027,agusa,0.5000,scenario cut from 2027, held
+2027,ageu,0.5000,scenario cut from 2027, held
+2027,aggbr,0.5000,scenario cut from 2027, held
+2027,agjpn,0.5000,scenario cut from 2027, held
+2027,agkor,0.5000,scenario cut from 2027, held
+2027,agtwn,0.5000,scenario cut from 2027, held
+2027,agoth_allies,0.5000,scenario cut from 2027, held
+2027,aeusa,0.5000,scenario cut from 2027, held
+2027,aeeu,0.5000,scenario cut from 2027, held
+2027,aegbr,0.5000,scenario cut from 2027, held
+2027,aejpn,0.5000,scenario cut from 2027, held
+2027,aekor,0.5000,scenario cut from 2027, held
+2027,aetwn,0.5000,scenario cut from 2027, held
+2027,aeoth_allies,0.5000,scenario cut from 2027, held
+2027,asusa,0.5000,scenario cut from 2027, held
+2027,aseu,0.5000,scenario cut from 2027, held
+2027,asgbr,0.5000,scenario cut from 2027, held
+2027,asjpn,0.5000,scenario cut from 2027, held
+2027,askor,0.5000,scenario cut from 2027, held
+2027,astwn,0.5000,scenario cut from 2027, held
+2027,asoth_allies,0.5000,scenario cut from 2027, held
+2027,arafr_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,arafr_us,0.5000,scenario cut from 2027, held (every destination)
+2027,arasia_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,arasia_us,0.5000,scenario cut from 2027, held (every destination)
+2027,arbra,0.5000,scenario cut from 2027, held (every destination)
+2027,aridn,0.5000,scenario cut from 2027, held (every destination)
+2027,arind,0.5000,scenario cut from 2027, held (every destination)
+2027,armex,0.5000,scenario cut from 2027, held (every destination)
+2027,aroth_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,aroth_cnbloc,0.5000,scenario cut from 2027, held (every destination)
+2027,aroth_us,0.5000,scenario cut from 2027, held (every destination)
+2027,arrus,0.5000,scenario cut from 2027, held (every destination)
+2027,arsau,0.5000,scenario cut from 2027, held (every destination)
+2027,artur,0.5000,scenario cut from 2027, held (every destination)
+2027,arvnm,0.5000,scenario cut from 2027, held (every destination)
+2027,amafr_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,amafr_us,0.5000,scenario cut from 2027, held (every destination)
+2027,amasia_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,amasia_us,0.5000,scenario cut from 2027, held (every destination)
+2027,ambra,0.5000,scenario cut from 2027, held (every destination)
+2027,amidn,0.5000,scenario cut from 2027, held (every destination)
+2027,amind,0.5000,scenario cut from 2027, held (every destination)
+2027,ammex,0.5000,scenario cut from 2027, held (every destination)
+2027,amoth_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,amoth_cnbloc,0.5000,scenario cut from 2027, held (every destination)
+2027,amoth_us,0.5000,scenario cut from 2027, held (every destination)
+2027,amrus,0.5000,scenario cut from 2027, held (every destination)
+2027,amsau,0.5000,scenario cut from 2027, held (every destination)
+2027,amtur,0.5000,scenario cut from 2027, held (every destination)
+2027,amvnm,0.5000,scenario cut from 2027, held (every destination)
+2027,agafr_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,agasia_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,agasia_us,0.5000,scenario cut from 2027, held (every destination)
+2027,agbra,0.5000,scenario cut from 2027, held (every destination)
+2027,agidn,0.5000,scenario cut from 2027, held (every destination)
+2027,agind,0.5000,scenario cut from 2027, held (every destination)
+2027,agmex,0.5000,scenario cut from 2027, held (every destination)
+2027,agoth_cnbloc,0.5000,scenario cut from 2027, held (every destination)
+2027,agoth_us,0.5000,scenario cut from 2027, held (every destination)
+2027,agrus,0.5000,scenario cut from 2027, held (every destination)
+2027,agsau,0.5000,scenario cut from 2027, held (every destination)
+2027,agtur,0.5000,scenario cut from 2027, held (every destination)
+2027,agvnm,0.5000,scenario cut from 2027, held (every destination)
+2027,aeafr_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,aeasia_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,aeasia_us,0.5000,scenario cut from 2027, held (every destination)
+2027,aebra,0.5000,scenario cut from 2027, held (every destination)
+2027,aeidn,0.5000,scenario cut from 2027, held (every destination)
+2027,aeind,0.5000,scenario cut from 2027, held (every destination)
+2027,aemex,0.5000,scenario cut from 2027, held (every destination)
+2027,aeoth_us,0.5000,scenario cut from 2027, held (every destination)
+2027,aerus,0.5000,scenario cut from 2027, held (every destination)
+2027,aesau,0.5000,scenario cut from 2027, held (every destination)
+2027,aetur,0.5000,scenario cut from 2027, held (every destination)
+2027,aevnm,0.5000,scenario cut from 2027, held (every destination)
+2027,asafr_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,asafr_us,0.5000,scenario cut from 2027, held (every destination)
+2027,asasia_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,asasia_us,0.5000,scenario cut from 2027, held (every destination)
+2027,asbra,0.5000,scenario cut from 2027, held (every destination)
+2027,asidn,0.5000,scenario cut from 2027, held (every destination)
+2027,asind,0.5000,scenario cut from 2027, held (every destination)
+2027,asmex,0.5000,scenario cut from 2027, held (every destination)
+2027,asoth_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,asoth_cnbloc,0.5000,scenario cut from 2027, held (every destination)
+2027,asoth_us,0.5000,scenario cut from 2027, held (every destination)
+2027,asrus,0.5000,scenario cut from 2027, held (every destination)
+2027,assau,0.5000,scenario cut from 2027, held (every destination)
+2027,astur,0.5000,scenario cut from 2027, held (every destination)
+2027,asvnm,0.5000,scenario cut from 2027, held (every destination)
+2027,yxafr_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,yxafr_us,0.5000,scenario cut from 2027, held (every destination)
+2027,yxasia_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,yxasia_us,0.5000,scenario cut from 2027, held (every destination)
+2027,yxbra,0.5000,scenario cut from 2027, held (every destination)
+2027,yxidn,0.5000,scenario cut from 2027, held (every destination)
+2027,yxind,0.5000,scenario cut from 2027, held (every destination)
+2027,yxmex,0.5000,scenario cut from 2027, held (every destination)
+2027,yxoth_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,yxoth_cnbloc,0.5000,scenario cut from 2027, held (every destination)
+2027,yxoth_us,0.5000,scenario cut from 2027, held (every destination)
+2027,yxrus,0.5000,scenario cut from 2027, held (every destination)
+2027,yxsau,0.5000,scenario cut from 2027, held (every destination)
+2027,yxtur,0.5000,scenario cut from 2027, held (every destination)
+2027,yxvnm,0.5000,scenario cut from 2027, held (every destination)
+2027,wxafr_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,wxafr_us,0.5000,scenario cut from 2027, held (every destination)
+2027,wxasia_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,wxasia_us,0.5000,scenario cut from 2027, held (every destination)
+2027,wxbra,0.5000,scenario cut from 2027, held (every destination)
+2027,wxidn,0.5000,scenario cut from 2027, held (every destination)
+2027,wxind,0.5000,scenario cut from 2027, held (every destination)
+2027,wxmex,0.5000,scenario cut from 2027, held (every destination)
+2027,wxoth_cn,0.5000,scenario cut from 2027, held (every destination)
+2027,wxoth_cnbloc,0.5000,scenario cut from 2027, held (every destination)
+2027,wxoth_us,0.5000,scenario cut from 2027, held (every destination)
+2027,wxrus,0.5000,scenario cut from 2027, held (every destination)
+2027,wxsau,0.5000,scenario cut from 2027, held (every destination)
+2027,wxtur,0.5000,scenario cut from 2027, held (every destination)
+2027,wxvnm,0.5000,scenario cut from 2027, held (every destination)
